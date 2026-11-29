@@ -424,9 +424,10 @@ def write_collection(rel_dir, c, config):
 
     pieces = c["pieces"]
     for i, p in enumerate(pieces):
-        prev_link = (f'<a class="prev" href="../{pieces[i-1]["slug"]}/">← {inline_title(pieces[i-1]["title"])}</a>'
+        # a non-breaking space ties each arrow to the word beside it, so it never wraps onto a line alone
+        prev_link = (f'<a class="prev" href="../{pieces[i-1]["slug"]}/">←&nbsp;{inline_title(pieces[i-1]["title"])}</a>'
                      if i > 0 else "<span></span>")
-        next_link = (f'<a class="next" href="../{pieces[i+1]["slug"]}/">{inline_title(pieces[i+1]["title"])} →</a>'
+        next_link = (f'<a class="next" href="../{pieces[i+1]["slug"]}/">{inline_title(pieces[i+1]["title"])}&nbsp;→</a>'
                      if i + 1 < len(pieces) else "<span></span>")
         above = f'<p class="collection-name"><a href="../"><em>{inline_title(c["title"])}</em></a></p>\n'
         below = (f'\n<nav class="sequence">{prev_link}<a class="up" href="../">Contents</a>'

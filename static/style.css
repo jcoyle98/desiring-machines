@@ -81,15 +81,17 @@ blockquote { margin: 1.25rem 2em; padding: 0; }
 .index li.empty { color: var(--muted); font-style: italic; }
 .index li {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: baseline;
-  gap: 0 1rem;
+  align-items: last baseline;   /* the date sits level with the title's last line */
+  gap: 0 1.5rem;
   padding: 0.55rem 0;
   border-bottom: 1px dotted var(--rule);
 }
 .index a { font-size: 1.05rem; }
-.index .meta { margin-left: auto; text-align: right; }  /* dates flush right, even when wrapped */
+/* the title keeps to its own column, never running over the date's: a title too long for it wraps there,
+   its later lines indented */
+.index li > a { flex: 1 1 auto; min-width: 0; padding-left: 1.5em; text-indent: -1.5em; }
+.index .meta { flex: none; margin-left: auto; text-align: right; white-space: nowrap; }  /* dates flush right */
 
 /* Poems */
 article > header { margin-bottom: 2rem; }

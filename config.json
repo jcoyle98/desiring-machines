@@ -11,6 +11,11 @@
   "redirects": {
     "writings/reviews/resolution-facing-ai/": "writings/essays/reviews/resolution-facing-ai/",
     "writings/reviews/the-turn-of-the-screw/": "writings/essays/reviews/the-turn-of-the-screw/",
-    "writings/reviews/kassandra/": "writings/essays/reviews/kassandra/"
+    "writings/reviews/kassandra/": "writings/essays/reviews/kassandra/",
+    "writings/poetry/meditations-on-a-late-poem/": "writings/poetry/constatations/meditations-on-a-late-poem/",
+    "writings/poetry/savitr-of-the-triple-fold/": "writings/poetry/constatations/savitr-of-the-triple-fold/",
+    "writings/poetry/apres-diner-chez-hegel/": "writings/poetry/constatations/apres-diner-chez-hegel/",
+    "writings/poetry/the-chameleon/": "writings/poetry/constatations/the-chameleon/",
+    "writings/poetry/the-parable-of-the-pail/": "writings/poetry/constatations/the-parable-of-the-pail/"
   }
 }
